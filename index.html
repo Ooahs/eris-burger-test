@@ -1,0 +1,194 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Eris Burger & Pizzaria em Artur Nogueira - Hambúrgueres artesanais, pizzas premium e espaço kids com super-heróis.">
+    <title>Eris Burger & Pizzaria | O Sabor que Une a Família</title>
+    
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;600;700;800&display=swap" rel="stylesheet">
+    
+    <script src="https://cdn.tailwindcss.com"></script>
+    
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    colors: {
+                        brand: '#d8ff9e',
+                        surface: '#F9FAFB',
+                        content: '#374151',
+                        muted: '#7c7d7e',
+                        divider: '#e8e8e8',
+                    },
+                    fontFamily: {
+                        sans: ['Plus Jakarta Sans', 'sans-serif'],
+                    },
+                    borderRadius: {
+                        '3xl': '1.5rem',
+                        '4xl': '2rem',
+                    }
+                }
+            }
+        }
+    </script>
+
+    <style>
+        body { background-color: #F9FAFB; color: #374151; scroll-behavior: smooth; }
+        .bento-card { transition: transform 0.3s ease, shadow 0.3s ease; }
+        .bento-card:hover { transform: translateY(-5px); }
+        .glass-nav { background: rgba(249, 250, 251, 0.8); backdrop-filter: blur(12px); border-bottom: 1px solid #e8e8e8; }
+        .icon-box { display: flex; align-items: center; justify-content: center; width: 48px; height: 48px; border-radius: 12px; margin-bottom: 24px; background-color: #d8ff9e; color: #0f172a; }
+    </style>
+</head>
+<body class="font-sans antialiased">
+
+    <nav class="glass-nav fixed w-full z-50 top-0 left-0">
+        <div class="max-w-7xl mx-auto px-6 h-20 flex items-center justify-between">
+            <div class="text-xl font-extrabold tracking-tight">
+                ERIS <span class="text-brand bg-slate-900 px-2 py-1 rounded-lg">BURGER</span>
+            </div>
+            
+            <div class="hidden md:flex gap-8 font-semibold text-sm">
+                <a href="#beneficios" class="hover:text-black transition">Diferenciais</a>
+                <a href="#avaliacoes" class="hover:text-black transition">Avaliações</a>
+                <a href="#contato" class="hover:text-black transition">Localização</a>
+            </div>
+
+            <button onclick="window.open('https://delivery.yooga.app/eris-burguer-e-pizza/tabs/home', '_blank')" 
+                    class="bg-brand text-slate-900 px-6 py-3 rounded-full font-bold text-sm shadow-sm hover:shadow-md transition-all active:scale-95">
+                Pedir Agora
+            </button>
+        </div>
+    </nav>
+
+    <section class="pt-40 pb-20 px-6">
+        <div class="max-w-7xl mx-auto grid md:grid-cols-2 gap-12 items-center">
+            <div class="space-y-8">
+                <h1 class="text-5xl md:text-7xl font-extrabold leading-tight tracking-tighter">
+                    O sabor que une a <span class="text-transparent bg-clip-text bg-gradient-to-r from-green-600 to-lime-400">família</span> em Artur Nogueira.
+                </h1>
+                <p class="text-lg text-muted max-w-lg leading-relaxed">
+                    Descubra o equilíbrio perfeito entre hambúrgueres artesanais e pizzas diferenciadas em um ambiente feito para você.
+                </p>
+                <div class="flex flex-col sm:flex-row gap-4">
+                    <button onclick="window.open('https://delivery.yooga.app/eris-burguer-e-pizza/tabs/home', '_blank')"
+                            class="bg-brand text-slate-900 px-8 py-4 rounded-2xl font-extrabold text-lg shadow-lg hover:brightness-105 transition-all">
+                        Acessar Cardápio Digital
+                    </button>
+                </div>
+            </div>
+            <div class="relative">
+                <img src="https://images.unsplash.com/photo-1568901346375-23c9450c58cd?auto=format&fit=crop&q=80&w=800" 
+                     alt="Hambúrguer Artesanal Eris" 
+                     class="rounded-4xl shadow-2xl transform rotate-2 hover:rotate-0 transition-transform duration-500">
+            </div>
+        </div>
+    </section>
+
+    <section id="beneficios" class="py-20 px-6">
+        <div class="max-w-7xl mx-auto text-center">
+            <div class="inline-block px-4 py-1 mb-6 border border-brand bg-brand/10 text-slate-800 rounded-full text-sm font-bold">
+                Ambiente Único em Artur Nogueira
+            </div>
+            <h2 class="text-3xl md:text-5xl font-bold mb-6">Por que somos a sua melhor escolha?</h2>
+            <p class="text-lg text-muted max-w-3xl mx-auto mb-16 leading-relaxed">
+                As crianças vivem uma verdadeira aventura com nossas <strong>grandes estátuas de super-heróis</strong> espalhadas pelo espaço, tornando cada refeição um momento épico e divertido para toda a família.
+            </p>
+
+            <div class="grid grid-cols-1 md:grid-cols-3 gap-6 text-left">
+                
+                <div class="bento-card bg-white p-8 rounded-3xl shadow-sm border border-divider">
+                    <div class="icon-box">
+                        <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><path d="M15 11h.01"/><path d="M11 15h.01"/><path d="M16 16h.01"/><path d="M10 11h.01"/><path d="M20 11a8.1 8.1 0 0 0-6.9-6.9 8.1 8.1 0 0 0-1.1 1.1 8.1 8.1 0 0 0-6.9 6.9 8.1 8.1 0 0 0 1.1 1.1 8.1 8.1 0 0 0 6.9 6.9 8.1 8.1 0 0 0 1.1-1.1 8.1 8.1 0 0 0 6.9-6.9Z"/><path d="M7 11c.2-2 1.3-3.6 3-4.5"/><path d="M11 19c-2-.2-3.6-1.3-4.5-3"/></svg>
+                    </div>
+                    <h3 class="text-xl font-bold mb-4">Qualidade Artesanal</h3>
+                    <p class="text-muted leading-relaxed">Pizzas com massas leves, fermentação lenta e ingredientes selecionados para o melhor sabor da região.</p>
+                </div>
+
+                <div class="bento-card bg-slate-900 text-white p-8 rounded-3xl shadow-sm md:mt-10">
+                    <div class="icon-box !bg-brand">
+                        <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="#0f172a" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><path d="M6 18h8"/><path d="M3 22h18"/><path d="M9 10h1"/><path d="M11 14h1"/><path d="M13 10h1"/><path d="M8 18h1"/><path d="M10 18h1"/><path d="M12 18h1"/><path d="M14 18h1"/><path d="M5 10v8h14v-8H5Z"/><path d="m5 10 7-7 7 7"/></svg>
+                    </div>
+                    <h3 class="text-xl font-bold mb-4">Espaço Kids Épico</h3>
+                    <p class="text-slate-400 leading-relaxed">Área ampla e segura com monitora dedicada. O destaque fica para nossas estátuas de heróis que encantam os pequenos.</p>
+                </div>
+
+                <div class="bento-card bg-white p-8 rounded-3xl shadow-sm border border-divider">
+                    <div class="icon-box">
+                        <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><path d="M3 9l9-7 9 7v11a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2z"/><polyline points="9 22 9 12 15 12 15 22"/></svg>
+                    </div>
+                    <h3 class="text-xl font-bold mb-4">Ambiente Familiar</h3>
+                    <p class="text-muted leading-relaxed">Local agradável e acolhedor, planejado para passar momentos inesquecíveis com quem você ama.</p>
+                </div>
+
+            </div>
+        </div>
+    </section>
+
+    <section id="avaliacoes" class="py-20 bg-white px-6">
+        <div class="max-w-7xl mx-auto">
+            <div class="text-center mb-16">
+                <span class="text-brand bg-slate-900 px-4 py-1 rounded-full text-xs font-bold uppercase tracking-widest italic">Feedback</span>
+                <h2 class="text-4xl font-extrabold mt-4">4.6 Estrelas no Google</h2>
+            </div>
+            
+            <div class="grid md:grid-cols-3 gap-8">
+                <div class="bg-surface p-8 rounded-3xl border border-divider italic leading-relaxed">
+                    "Pedimos esfirras e vitamina de açaí; estava tudo muito bom. As esfirras têm tamanho grande e massa leve. O espaço kids conta com monitor, permitindo que os pais aproveitem."
+                    <p class="mt-6 not-italic font-bold text-sm">— Thiago Ramos</p>
+                </div>
+                <div class="bg-surface p-8 rounded-3xl border border-divider italic leading-relaxed">
+                    "Comida excelente e pizzas diferenciadas. Os lanches são deliciosos, com ingredientes de qualidade. Espaço kids amplo e seguro. Recomendo para famílias."
+                    <p class="mt-6 not-italic font-bold text-sm">— Brunohs</p>
+                </div>
+                <div class="bg-surface p-8 rounded-3xl border border-divider italic leading-relaxed">
+                    "Lugar muito agradável e familiar. As crianças adoram o espaço kids com a monitora, que interage e brinca com elas."
+                    <p class="mt-6 not-italic font-bold text-sm">— Letícia Carvalho</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <footer id="contato" class="bg-slate-900 text-slate-400 py-20 px-6">
+        <div class="max-w-7xl mx-auto grid md:grid-cols-2 gap-12">
+            <div>
+                <div class="text-2xl font-extrabold text-white mb-6 uppercase tracking-tighter">
+                    ERIS <span class="text-brand">BURGER & PIZZARIA</span>
+                </div>
+                <p class="mb-2">R. Júlio Caetano, 397 - Jardim de Faveri</p>
+                <p class="mb-6">Artur Nogueira - SP, 13163-122</p>
+                <p class="text-white font-bold mb-4 text-2xl">(19) 3827-2160</p>
+                <p class="text-xs text-slate-500 max-w-xs">Toda a alimentação é feita com muito amor e carinho para oferecer a melhor qualidade para você.</p>
+            </div>
+            
+            <div class="bg-slate-800 p-8 rounded-3xl text-white border border-slate-700">
+                <h3 class="text-xl font-bold mb-6 flex items-center gap-2">
+                    <svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="10"/><polyline points="12 6 12 12 16 14"/></svg>
+                    Horário de Funcionamento
+                </h3>
+                <ul class="space-y-3 opacity-90">
+                    <li class="flex justify-between border-b border-slate-700 pb-2"><span>Terça a Domingo</span> <span class="font-bold text-brand">10:30 – 23:30</span></li>
+                    <li class="flex justify-between pt-1 font-medium"><span>Segunda-feira</span> <span class="text-red-400 uppercase text-xs font-bold tracking-widest">Fechado</span></li>
+                </ul>
+            </div>
+        </div>
+        <div class="max-w-7xl mx-auto border-t border-slate-800 mt-16 pt-8 text-center text-xs tracking-widest">
+            © 2026 ERIS BURGER & PIZZARIA. TODOS OS DIREITOS RESERVADOS.
+        </div>
+    </footer>
+
+    <script>
+        document.querySelectorAll('a[href^="#"]').forEach(anchor => {
+            anchor.addEventListener('click', function (e) {
+                e.preventDefault();
+                document.querySelector(this.getAttribute('href')).scrollIntoView({
+                    behavior: 'smooth'
+                });
+            });
+        });
+    </script>
+</body>
+</html>
